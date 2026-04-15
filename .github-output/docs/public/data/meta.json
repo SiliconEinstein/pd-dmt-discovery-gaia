@@ -1,0 +1,6 @@
+{
+  "package_name": "pd_dmt_discovery",
+  "namespace": "github",
+  "name": "pd-dmt-discovery-gaia",
+  "description": "Gaia knowledge package formalizing So et al. (2026): TPP1 as a novel disease-modifying therapeutic target for Parkinson's disease, identified via KG-based AI prediction and validated by transcriptomic and functional assays."
+}

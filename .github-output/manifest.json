@@ -1,0 +1,30 @@
+{
+  "package_name": "pd_dmt_discovery",
+  "generated_at": "2026-04-15T04:07:25.970544+00:00",
+  "wiki_pages": [
+    "Home.md",
+    "Module-motivation.md",
+    "Module-s2-methods.md",
+    "Module-s3-results.md",
+    "Module-s4-discussion.md",
+    "Inference-Results.md"
+  ],
+  "pages_sections": [
+    "motivation.md",
+    "s2_methods.md",
+    "s3_results.md",
+    "s4_discussion.md"
+  ],
+  "assets": [
+    "paper.pdf"
+  ],
+  "exported_conclusions": [
+    "framework_is_generalizable",
+    "tpp1_has_proteolytic_mechanism",
+    "tpp1_is_novel_pd_dmt",
+    "tpp1_protective_role"
+  ],
+  "total_claims": 34,
+  "total_beliefs": 45,
+  "readme_placeholders": []
+}

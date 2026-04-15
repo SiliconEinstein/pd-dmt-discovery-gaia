@@ -1,0 +1,1230 @@
+{
+  "modules": [
+    {
+      "id": "motivation",
+      "order": 0,
+      "node_count": 9,
+      "strategy_count": 0
+    },
+    {
+      "id": "s2_methods",
+      "order": 1,
+      "node_count": 9,
+      "strategy_count": 3
+    },
+    {
+      "id": "s3_results",
+      "order": 2,
+      "node_count": 15,
+      "strategy_count": 7
+    },
+    {
+      "id": "s4_discussion",
+      "order": 3,
+      "node_count": 12,
+      "strategy_count": 8
+    }
+  ],
+  "cross_module_edges": [
+    {
+      "from_module": "s2_methods",
+      "to_module": "s4_discussion",
+      "count": 1
+    },
+    {
+      "from_module": "s3_results",
+      "to_module": "s4_discussion",
+      "count": 5
+    }
+  ],
+  "nodes": [
+    {
+      "id": "github:pd_dmt_discovery::pd_definition",
+      "label": "pd_definition",
+      "title": "PD definition",
+      "type": "setting",
+      "module": "motivation",
+      "content": "Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by the loss of dopaminergic neurons in the substantia nigra and the accumulation of Lewy bodies composed primarily of misfolded alpha-synuclein protein.",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::alpha_syn_pathology",
+      "label": "alpha_syn_pathology",
+      "title": "Alpha-synuclein pathology in PD",
+      "type": "setting",
+      "module": "motivation",
+      "content": "Alpha-synuclein (alpha-syn, encoded by the SNCA gene) is a central player in PD pathogenesis. Misfolded alpha-synuclein aggregates into oligomers and fibrils that form Lewy bodies, a hallmark of PD. Preformed fibrils (PFFs) seed further aggregation in cellular and animal models.",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::kg_ai_approach",
+      "label": "kg_ai_approach",
+      "title": "KG-AI approach for target discovery",
+      "type": "setting",
+      "module": "motivation",
+      "content": "Knowledge graph (KG)-based artificial intelligence systems integrate heterogeneous biomedical data (genes, diseases, drugs, pathways) into a unified graph structure. Link prediction algorithms on these graphs can identify novel gene-disease associations not evident from individual data sources alone.",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::standigm_ask_platform",
+      "label": "standigm_ask_platform",
+      "title": "Standigm ASK platform",
+      "type": "setting",
+      "module": "motivation",
+      "content": "Standigm ASK is a published, validated KG-based AI platform that integrates 30,888 biomedical entities (genes, diseases, drugs, pathways) and uses graph neural network-based link prediction to identify novel therapeutic targets for specified diseases.",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::ora_definition",
+      "label": "ora_definition",
+      "title": "ORA definition",
+      "type": "setting",
+      "module": "motivation",
+      "content": "Over-representation analysis (ORA) is a statistical method that tests whether a set of genes is enriched for membership in a predefined reference gene set (e.g., known PD-associated genes) beyond what would be expected by chance, using Fisher's exact test or hypergeometric distribution.",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::pff_model_definition",
+      "label": "pff_model_definition",
+      "title": "PFF seeding model definition",
+      "type": "setting",
+      "module": "motivation",
+      "content": "The preformed fibril (PFF) seeding model uses recombinant alpha-synuclein fibrils to seed intracellular aggregation in cell culture. In this study, A53T alpha-synuclein-EGFP SH-SY5Y neuroblastoma cells were treated with 250 nM PFFs for 24 hours to induce alpha-synuclein aggregation.",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::rq_dmt",
+      "label": "rq_dmt",
+      "title": "Research question",
+      "type": "question",
+      "module": "motivation",
+      "content": "Can knowledge graph-based AI prediction, combined with multi-modal experimental validation, identify novel disease-modifying therapeutic (DMT) targets for Parkinson's disease?",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::no_approved_dmt",
+      "label": "no_approved_dmt",
+      "title": "No approved PD DMTs",
+      "type": "claim",
+      "module": "motivation",
+      "content": "As of 2025, there are no approved disease-modifying therapies (DMTs) for Parkinson's disease. All current PD treatments are symptomatic, primarily targeting dopamine replacement (levodopa, dopamine agonists) or symptom management, without altering the underlying neurodegenerative process.",
+      "prior": 0.95,
+      "belief": 0.95,
+      "exported": false,
+      "metadata": {
+        "prior": 0.95,
+        "prior_justification": "Established clinical fact as of 2025."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::kg_advantages",
+      "label": "kg_advantages",
+      "title": "KG advantages for target discovery",
+      "type": "claim",
+      "module": "motivation",
+      "content": "Knowledge graph-based approaches for therapeutic target discovery offer several advantages over traditional single-data-source methods: (1) they integrate heterogeneous data types (genomic, proteomic, clinical), (2) they can identify indirect gene-disease relationships through multi-hop paths, and (3) they are not limited to known disease genes as starting points.",
+      "prior": 0.75,
+      "belief": 0.75,
+      "exported": false,
+      "metadata": {
+        "prior": 0.75,
+        "prior_justification": "General advantages of KG approaches — widely acknowledged but not all claimed advantages are uniformly demonstrated."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::pd_association_genes",
+      "label": "pd_association_genes",
+      "title": "PD reference gene set curation",
+      "type": "setting",
+      "module": "s2_methods",
+      "content": "The PD-associated reference gene set was curated from DisGeNET (C0030567), OMIM, and PD-relevant KEGG pathways (hsa05012, hsa04728, hsa04140). Novelty was defined as absence from this curated reference set.",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::alphafold_multimer_method",
+      "label": "alphafold_multimer_method",
+      "title": "AlphaFold-Multimer method",
+      "type": "setting",
+      "module": "s2_methods",
+      "content": "AlphaFold-Multimer v3 was used to predict protein-protein complex structures. The method generates predicted structures with per-residue confidence scores (pLDDT) and predicted alignment error (PAE) matrices quantifying inter-chain confidence. For intrinsically disordered proteins (IDPs) like alpha-synuclein, prediction confidence is typically lower than for structured proteins.",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::kg_prediction_2527_targets",
+      "label": "kg_prediction_2527_targets",
+      "title": "KG predicts 2527 PD target candidates",
+      "type": "claim",
+      "module": "s2_methods",
+      "content": "The Standigm ASK knowledge graph AI platform, queried with Parkinson's disease as the target disease, predicted 2,527 potential therapeutic target genes from a knowledge graph containing 30,888 biomedical entities. These predictions are based on graph neural network link prediction scores between gene nodes and the PD disease node.",
+      "prior": 0.8,
+      "belief": 0.8,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 2",
+        "prior": 0.8,
+        "prior_justification": "Standigm ASK is a published, validated KG-AI platform. The prediction of 2527 targets is a reproducible computational result. Slight uncertainty from platform parameter choices and KG completeness."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::ora_74_enriched",
+      "label": "ora_74_enriched",
+      "title": "ORA identifies 74 enriched targets",
+      "type": "claim",
+      "module": "s2_methods",
+      "content": "Over-representation analysis (ORA) of the 2,527 AI-predicted PD target genes against the curated PD-associated reference gene set identified 74 genes in the enriched subgraph. These 74 genes show statistically significant overlap with known PD-associated genes (Fisher's exact test), indicating the AI predictions are enriched for biologically relevant PD targets.",
+      "prior": null,
+      "belief": 0.8393200000000001,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 3A",
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "kg_prediction_2527_targets"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::novel_targets_filtered",
+      "label": "novel_targets_filtered",
+      "title": "5 novel PD target candidates identified",
+      "type": "claim",
+      "module": "s2_methods",
+      "content": "From the 74 ORA-enriched genes, filtering out genes already in the curated PD-associated reference set yielded 5 novel candidate genes not previously linked to PD: EPRS1 (glutamyl-prolyl-tRNA synthetase 1), TPP1 (tripeptidyl peptidase 1), PTRH2 (peptidyl-tRNA hydrolase 2), MYH9 (myosin heavy chain 9), and LARP7 (La ribonucleoprotein 7). These represent genuinely new candidates absent from DisGeNET, OMIM, and PD KEGG pathways.",
+      "prior": null,
+      "belief": 0.8769386119999999,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 3B",
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "ora_74_enriched"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_eprs1_connected_to_snca",
+      "label": "tpp1_eprs1_connected_to_snca",
+      "title": "TPP1 and EPRS1 connected to SNCA in KG",
+      "type": "claim",
+      "module": "s2_methods",
+      "content": "In the knowledge graph subgraph for the 5 novel candidates, TPP1 and EPRS1 are connected to SNCA (alpha-synuclein gene) through intermediate nodes, while PTRH2, MYH9, and LARP7 lack direct or short-path connections to SNCA. This topological feature distinguishes TPP1 and EPRS1 as candidates with closer network proximity to the central PD pathology gene.",
+      "prior": 0.9,
+      "belief": 0.9,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 3C",
+        "prior": 0.9,
+        "prior_justification": "Direct observation from the knowledge graph structure (Fig. 3). The connection exists or doesn't — high confidence. Minor uncertainty from KG curation quality."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_top_candidate",
+      "label": "tpp1_top_candidate",
+      "title": "TPP1 selected as top candidate",
+      "type": "claim",
+      "module": "s2_methods",
+      "content": "TPP1 (tripeptidyl peptidase 1) was selected as the top candidate for experimental validation based on: (1) it was among the 5 novel genes identified through KG prediction + ORA enrichment + novelty filtering, (2) it has direct network connections to SNCA in the knowledge graph, and (3) its known function as a lysosomal serine protease (implicated in CLN2/Batten disease) provides a biologically plausible link to protein clearance mechanisms relevant to alpha-synuclein homeostasis.",
+      "prior": null,
+      "belief": 0.8148355715103213,
+      "exported": false,
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "novel_targets_filtered",
+              "tpp1_eprs1_connected_to_snca"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_knockdown_50pct",
+      "label": "tpp1_knockdown_50pct",
+      "title": "TPP1 knockdown ~50% validated by qRT-PCR",
+      "type": "claim",
+      "module": "s2_methods",
+      "content": "siRNA-mediated TPP1 knockdown in A53T alpha-synuclein-EGFP SH-SY5Y cells achieved approximately 50% reduction in TPP1 mRNA expression as validated by quantitative reverse transcription PCR (qRT-PCR), confirming effective gene silencing for functional studies.",
+      "prior": 0.9,
+      "belief": 0.9,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 6A",
+        "prior": 0.9,
+        "prior_justification": "qRT-PCR validated ~50% knockdown — standard, reliable technique."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::pff_no_cytotoxicity",
+      "label": "pff_no_cytotoxicity",
+      "title": "PFF treatment non-cytotoxic",
+      "type": "claim",
+      "module": "s2_methods",
+      "content": "Treatment of SH-SY5Y cells with 250 nM preformed fibrils (PFFs) for 24 hours did not cause significant cytotoxicity as measured by cell viability assay, confirming that the observed alpha-synuclein aggregation phenotype is not confounded by cell death.",
+      "prior": 0.9,
+      "belief": 0.9,
+      "exported": false,
+      "metadata": {
+        "prior": 0.9,
+        "prior_justification": "Cell viability assay at 250 nM PFF for 24h — straightforward measurement."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::snrna_expression_setup",
+      "label": "snrna_expression_setup",
+      "title": "snRNA-seq dataset and cell types",
+      "type": "setting",
+      "module": "s3_results",
+      "content": "Single-nucleus RNA sequencing (snRNA-seq) data from the human substantia nigra (GSE178265) comprising eight control and seven PD samples was analyzed using the Seurat pipeline. Five major cell types were identified: astrocytes, microglia, neurons, oligodendrocytes, and oligodendrocyte precursor cells (OPCs).",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_expression_elevated_all_pd_cells",
+      "label": "tpp1_expression_elevated_all_pd_cells",
+      "title": "TPP1 elevated across all PD cell types (snRNA-seq)",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "Among the five predicted DMT target genes (EPRS1, TPP1, PTRH2, MYH9, LARP7), TPP1 showed consistently elevated expression across all PD cell types (astrocytes, microglia, neurons, oligodendrocytes, OPCs) compared to controls, whereas the other four genes displayed variable, cell type-dependent patterns. EPRS1 showed high expression in neurons but variable patterns in other cell types; MYH9 showed elevated expression mainly in astrocytes; PTRH2 and LARP7 showed inconsistent changes across cell types.",
+      "prior": 0.8,
+      "belief": 0.9236160814865749,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 4B",
+        "prior": 0.8,
+        "prior_justification": "snRNA-seq expression analysis from GSE178265 (8 control, 7 PD samples). Moderate sample size. Consistent elevation across all cell types in dot plot but without individual cell-type statistical tests.",
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "tpp1_upregulation_supports_dmt"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::deseq2_setup",
+      "label": "deseq2_setup",
+      "title": "DESeq2 analysis setup for dopaminergic neurons",
+      "type": "setting",
+      "module": "s3_results",
+      "content": "Differential gene expression (DGE) analysis was performed using DESeq2 on bulk RNA-seq data from neuromelanin-positive (NM+) dopaminergic neurons isolated by laser capture microdissection from post-mortem human substantia nigra samples, comparing early-stage PD, late-stage PD, and age-matched healthy controls (Tiklova et al. dataset).",
+      "prior": null,
+      "belief": null,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_upregulated_late_pd",
+      "label": "tpp1_upregulated_late_pd",
+      "title": "TPP1 significantly upregulated in late-stage PD neurons",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "TPP1 was significantly upregulated in neuromelanin-positive dopaminergic neurons from late-stage PD patients compared to controls (adjusted p-value = 0.0026; log2 fold change = 0.35), as determined by DESeq2 analysis. No significant expression changes were observed for the other four candidate genes (EPRS1, PTRH2, MYH9, LARP7) in pairwise comparisons between late-stage PD and controls.",
+      "prior": 0.9,
+      "belief": 0.969855696702101,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 5A-B",
+        "prior": 0.9,
+        "prior_justification": "DESeq2 analysis with adjusted p = 0.0026 and log2FC = 0.35. Strong statistical evidence from laser-captured dopaminergic neurons. Specificity to TPP1 (other 4 candidates not significant) strengthens the finding.",
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "tpp1_upregulation_supports_dmt"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_not_significant_early_pd",
+      "label": "tpp1_not_significant_early_pd",
+      "title": "TPP1 not significant in early-stage PD",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "In early-stage PD dopaminergic neurons compared to controls, TPP1 did not show significant differential expression. No significant expression changes across either early or late PD were observed for the other four candidate genes (EPRS1, PTRH2, MYH9, LARP7), indicating that the transcriptomic signal for TPP1 is specific to late-stage disease.",
+      "prior": 0.85,
+      "belief": 0.85,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Supplementary Fig. 1",
+        "prior": 0.85,
+        "prior_justification": "Negative result from DESeq2 analysis. Well-powered statistical test (same dataset as the positive late-stage finding)."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_upregulation_supports_dmt",
+      "label": "tpp1_upregulation_supports_dmt",
+      "title": "TPP1 expression pattern supports DMT relevance",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "The selective upregulation of TPP1 in late-stage PD dopaminergic neurons, combined with its consistent elevation across all PD cell types in snRNA-seq, supports TPP1 as a gene of interest whose expression changes correlate with disease progression, suggesting potential relevance as a disease-modifying therapeutic target.",
+      "prior": null,
+      "belief": 0.715623157102892,
+      "exported": false,
+      "metadata": {}
+    },
+    {
+      "id": "github:pd_dmt_discovery::_anon_000",
+      "label": "",
+      "title": null,
+      "type": "claim",
+      "module": "s3_results",
+      "content": "Are observations independent? Do they support the same law?",
+      "prior": null,
+      "belief": 0.5,
+      "exported": false,
+      "metadata": {
+        "helper_kind": "composition_validity",
+        "generated": true,
+        "warrant": "Two independent transcriptomic analyses converge on TPP1: (1) DESeq2 bulk RNA-seq shows TPP1 is significantly upregulated in late-stage PD dopaminergic neurons while the other four candidates show no change; (2) snRNA-seq from substantia nigra shows TPP1 is consistently elevated across all PD cell types. The two datasets use different technologies (bulk vs. single-nucleus), different samples, and different analytical pipelines, making them genuinely independent observations."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_kd_increases_aggregation",
+      "label": "tpp1_kd_increases_aggregation",
+      "title": "TPP1 knockdown increases alpha-synuclein aggregation (confocal)",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "In the A53T alpha-synuclein-EGFP SH-SY5Y PFF seeding model, TPP1 knockdown (via siRNA, ~50% reduction) significantly increased the number of alpha-synuclein aggregates per cell compared to control siRNA-transfected cells after 24-hour PFF treatment (250 nM), as quantified by confocal fluorescence imaging (p < 0.01, mean +/- SEM from three independent experiments).",
+      "prior": 0.9,
+      "belief": 0.9697415329334769,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 6A-B",
+        "prior": 0.9,
+        "prior_justification": "Direct experimental observation: confocal imaging quantification of alpha-synuclein aggregates. Statistical significance p < 0.01, mean +/- SEM from three independent experiments.",
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "tpp1_modulates_aggregation"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_kd_increases_insoluble_fraction",
+      "label": "tpp1_kd_increases_insoluble_fraction",
+      "title": "TPP1 knockdown increases insoluble alpha-synuclein (fractionation)",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "Sequential fractionation of TPP1-knockdown SH-SY5Y cells treated with PFFs (250 nM, 24 h) revealed a significant increase in Triton X-100-insoluble alpha-synuclein compared to control cells, as quantified by immunoblot densitometry (p < 0.05). The insoluble fraction represents aggregated alpha-synuclein species resistant to mild detergent extraction.",
+      "prior": 0.85,
+      "belief": 0.9540591285629342,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Fig. 6C-D",
+        "prior": 0.85,
+        "prior_justification": "Biochemical fractionation with immunoblot densitometry. Statistical significance p < 0.05. Independent of imaging readout but same cell system.",
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "tpp1_modulates_aggregation"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_modulates_aggregation",
+      "label": "tpp1_modulates_aggregation",
+      "title": "TPP1 modulates alpha-synuclein aggregation (combined evidence)",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "TPP1 modulates alpha-synuclein aggregation in the PFF seeding model: its knockdown enhances both the formation of visible alpha-synuclein aggregates (confocal imaging) and the accumulation of detergent-insoluble alpha-synuclein species (biochemical fractionation), providing experimental support for a protective role of TPP1 in alpha-synuclein homeostasis.",
+      "prior": null,
+      "belief": 0.7667028622175837,
+      "exported": false,
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "pff_no_cytotoxicity",
+              "tpp1_knockdown_50pct"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::_anon_001",
+      "label": "",
+      "title": null,
+      "type": "claim",
+      "module": "s3_results",
+      "content": "Are observations independent? Do they support the same law?",
+      "prior": null,
+      "belief": 0.5,
+      "exported": false,
+      "metadata": {
+        "helper_kind": "composition_validity",
+        "generated": true,
+        "warrant": "Two independent experimental readouts in the same PFF seeding model confirm TPP1's role in alpha-synuclein aggregation: confocal imaging (aggregate count) and biochemical fractionation (insoluble species). These readouts use different detection methods (fluorescence microscopy vs. immunoblot) and measure different aspects of aggregation, providing genuinely independent confirmation. The shared experimental system (same cell line, same TPP1 knockdown, same PFF treatment) is an explicit dependency already captured via background references to @tpp1_knockdown_50pct and @pff_no_cytotoxicity."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::alphafold_predicts_interaction",
+      "label": "alphafold_predicts_interaction",
+      "title": "AlphaFold predicts TPP1-alpha-synuclein complex",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "AlphaFold-Multimer v3 predicted a 1:1 complex between alpha-synuclein (Chain A) and TPP1 (Chain B) with high confidence in the folded TPP1 region and lower confidence across the disordered alpha-synuclein chain, consistent with the predicted alignment error (PAE) matrix.",
+      "prior": 0.65,
+      "belief": 0.65,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Supplementary Fig. 4A",
+        "prior": 0.65,
+        "prior_justification": "AlphaFold-Multimer predictions for IDPs like alpha-synuclein are less reliable. PAE shows high confidence only in TPP1 region. Computational prediction only, no experimental validation of the complex."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::interface_at_catalytic_triad",
+      "label": "interface_at_catalytic_triad",
+      "title": "Interface involves alpha-synuclein N-terminus and TPP1 catalytic region",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "Contact-density profiling of the AlphaFold-Multimer model identified two dominant alpha-synuclein regions -- A20-23 (E-K-T-K) and A86-95 (L-Y-V-S-K-T) -- interacting with TPP1, with additional weaker contacts near A74-77. On TPP1, the interface spans a broad interaction patch (B179-192 and extending toward residues flanking the catalytic domain, B360-361, B472-476).",
+      "prior": 0.6,
+      "belief": 0.6,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Supplementary Fig. 4B",
+        "prior": 0.6,
+        "prior_justification": "Contact-density profiling from an AlphaFold model. Confidence conditioned on model accuracy. The interface mapping is computational analysis of a computational prediction — double uncertainty."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::substrate_like_binding",
+      "label": "substrate_like_binding",
+      "title": "Substrate-like binding at TPP1 catalytic triad",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "Alpha-synuclein residues A21 (K) and A22 (T) are positioned in close proximity to TPP1's catalytic triad (Ser475, Glu272, Asp360) with relaxed heavy-atom distances of A21-Ser475 = 2.95 angstrom and A22-Asp360 = 3.01 angstrom. This configuration is consistent with a substrate-like binding mode that positions the alpha-synuclein N-terminus near the catalytic pocket, facilitating proteolytic processing.",
+      "prior": 0.55,
+      "belief": 0.55,
+      "exported": false,
+      "metadata": {
+        "figure": "artifacts/paper.pdf, Supplementary Fig. 4C",
+        "prior": 0.55,
+        "prior_justification": "Atomic distances ~3 angstrom within substrate-binding range, but from a computational model of an IDP. Consistent interpretation but not confirmed by mutagenesis, crosslinking, or enzymatic activity assays."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::structural_supports_proteolytic_mechanism",
+      "label": "structural_supports_proteolytic_mechanism",
+      "title": "Structural model supports proteolytic clearance mechanism",
+      "type": "claim",
+      "module": "s3_results",
+      "content": "The structural predictions from AlphaFold-Multimer -- showing direct alpha-synuclein-TPP1 interaction at TPP1's catalytic triad via a substrate-like N-terminal docking -- are consistent with the biochemical results demonstrating TPP1-dependent alpha-synuclein degradation. The S53 serine-protease domain of TPP1 captures alpha-synuclein via an N-terminal docking patch at positions adjacent to the Ser475-Glu272-Asp360 catalytic pocket.",
+      "prior": null,
+      "belief": 0.5804903217499999,
+      "exported": false,
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alphafold_predicts_interaction",
+              "interface_at_catalytic_triad",
+              "substrate_like_binding"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt",
+      "label": "tpp1_is_novel_pd_dmt",
+      "title": "TPP1 is a novel PD DMT target (core conclusion)",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "TPP1 (tripeptidyl peptidase 1) is a previously underappreciated and mechanistically plausible disease-modifying therapeutic (DMT) target for Parkinson's disease. This conclusion is supported by convergent evidence from: (1) AI-based knowledge graph prediction and subgraph enrichment analysis identifying TPP1 as a top novel candidate, (2) transcriptomic upregulation selectively in late-stage PD dopaminergic neurons, and (3) functional validation showing TPP1 knockdown increases alpha-synuclein aggregation in vitro.",
+      "prior": null,
+      "belief": 0.6898935487836168,
+      "exported": true,
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "tpp1_modulates_aggregation",
+              "tpp1_top_candidate",
+              "tpp1_upregulation_supports_dmt"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_has_proteolytic_mechanism",
+      "label": "tpp1_has_proteolytic_mechanism",
+      "title": "Structural mechanism for TPP1-mediated alpha-synuclein clearance",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "AlphaFold-Multimer structural modeling provides a mechanistic explanation for TPP1's role: it predicts a direct TPP1-alpha-synuclein interaction at the catalytic triad (Ser475-Glu272-Asp360) with substrate-like binding geometry, consistent with proteolytic clearance of alpha-synuclein by TPP1's serine protease activity.",
+      "prior": null,
+      "belief": 0.6599496895601347,
+      "exported": true,
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "structural_supports_proteolytic_mechanism",
+              "tpp1_is_novel_pd_dmt"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::tpp1_protective_role",
+      "label": "tpp1_protective_role",
+      "title": "TPP1 has protective role in alpha-synuclein homeostasis",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "TPP1 plays a protective role in alpha-synuclein homeostasis: its expression is upregulated in PD (possibly as a compensatory response to increasing alpha-synuclein pathology), and its loss-of-function (knockdown) leads to increased alpha-synuclein aggregation. This is consistent with TPP1's known function as a lysosomal serine protease involved in protein clearance, specifically neuronal ceroid lipofuscinosis (CLN2 disease) when mutated.",
+      "prior": null,
+      "belief": 0.8675607901748417,
+      "exported": true,
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "tpp1_modulates_aggregation",
+              "tpp1_upregulated_late_pd"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::obs_tpp1_selective_pattern",
+      "label": "obs_tpp1_selective_pattern",
+      "title": "TPP1 selective upregulation and functional effect",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "TPP1 shows a selective pattern distinguishing it from the other 4 novel candidates: (1) only TPP1 is significantly upregulated in late-stage PD dopaminergic neurons (the other 4 are not); (2) TPP1 knockdown specifically increases alpha-synuclein aggregation without general cytotoxicity. This selectivity requires an explanation beyond the raw experimental observations.",
+      "prior": 0.9,
+      "belief": 0.9996464531726263,
+      "exported": false,
+      "metadata": {
+        "prior": 0.9,
+        "prior_justification": "Directly observed from experimental data: TPP1 uniquely upregulated among 5 candidates, knockdown specifically increases aggregation. Synthesizes established results.",
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "alt_nonspecific_stress",
+              "obs_tpp1_selective_pattern",
+              "tpp1_protective_role"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::alt_nonspecific_stress",
+      "label": "alt_nonspecific_stress",
+      "title": "Alternative: non-specific lysosomal stress response",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "TPP1 upregulation in PD is a non-specific consequence of lysosomal stress. Many lysosomal genes are dysregulated in neurodegeneration, and TPP1 upregulation may reflect general lysosomal dysfunction without implying a specific protective role against alpha-synuclein. The knockdown-induced aggregation increase could be an indirect effect of impaired autophagy rather than loss of a dedicated clearance mechanism.",
+      "prior": 0.35,
+      "belief": 0.42075195387484426,
+      "exported": false,
+      "metadata": {
+        "prior": 0.35,
+        "prior_justification": "Non-specific lysosomal stress is plausible in general but poorly explains TPP1's selectivity — it would predict broad lysosomal gene changes, not isolated TPP1 upregulation. Low explanatory power for the specific observation."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::pred_protective_selectivity",
+      "label": "pred_protective_selectivity",
+      "title": "Prediction: compensatory protection",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "The compensatory protection hypothesis predicts: (1) selective upregulation of TPP1 among candidate genes, reflecting a targeted cellular response to alpha-synuclein burden rather than broad lysosomal activation; (2) specific increase in alpha-synuclein aggregation upon TPP1 knockdown, consistent with loss of a dedicated clearance mechanism.",
+      "prior": 0.9,
+      "belief": 0.9995382207312852,
+      "exported": false,
+      "metadata": {
+        "prior": 0.9,
+        "prior_justification": "Strong logical connection: if TPP1 is specifically protective, selectivity in upregulation and knockdown effect follows directly."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::pred_stress_broad_effects",
+      "label": "pred_stress_broad_effects",
+      "title": "Prediction: non-specific stress",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "The non-specific stress hypothesis predicts: (1) broad upregulation of multiple lysosomal genes rather than selective TPP1 elevation; (2) TPP1 knockdown would cause general lysosomal dysfunction markers alongside aggregation changes, rather than an isolated aggregation phenotype.",
+      "prior": 0.85,
+      "belief": 0.9992973722802444,
+      "exported": false,
+      "metadata": {
+        "prior": 0.85,
+        "prior_justification": "Reasonable prediction: non-specific stress would indeed cause broad effects. The prediction itself is sound; it's the match to observation that's poor."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::_anon_002",
+      "label": "",
+      "title": null,
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "compare(The compensatory protection hypothesis predicts: (1) selective upregulation of TPP1 among candidate genes, reflecting a targeted cellular response to alpha-synuclein burden rather than broad lysosomal activation; (2) specific increase in alpha-synuclein aggregation upon TPP1 knockdown, consistent with loss of a dedicated clearance mechanism., The non-specific stress hypothesis predicts: (1) broad upregulation of multiple lysosomal genes rather than selective TPP1 elevation; (2) TPP1 knockdown would cause general lysosomal dysfunction markers alongside aggregation changes, rather than an isolated aggregation phenotype., TPP1 shows a selective pattern distinguishing it from the other 4 novel candidates: (1) only TPP1 is significantly upregulated in late-stage PD dopaminergic neurons (the other 4 are not); (2) TPP1 knockdown specifically increases alpha-synuclein aggregation without general cytotoxicity. This selectivity requires an explanation beyond the raw experimental observations.)",
+      "prior": null,
+      "belief": 0.9999988825916077,
+      "exported": false,
+      "metadata": {
+        "helper_kind": "comparison_claim",
+        "generated": true
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::_anon_003",
+      "label": "",
+      "title": null,
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "abduction_validity(support, support, compare)",
+      "prior": null,
+      "belief": 0.5,
+      "exported": false,
+      "metadata": {
+        "helper_kind": "composition_validity",
+        "generated": true,
+        "warrant": "Both hypotheses attempt to explain TPP1's upregulation in PD. The selectivity of TPP1's upregulation and the specificity of its knockdown phenotype discriminate between them."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::framework_is_generalizable",
+      "label": "framework_is_generalizable",
+      "title": "Framework is generalizable to other diseases",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "The integrative framework combining knowledge graph-based AI prediction with subgraph-level enrichment analysis, followed by multi-modal experimental validation (transcriptomic, cellular, biochemical, structural), provides a generalizable strategy for therapeutic target identification applicable to diverse disease contexts beyond PD. The framework does not require disease-specific training or additional experimental datasets.",
+      "prior": null,
+      "belief": 0.7237669725479661,
+      "exported": true,
+      "metadata": {
+        "gaia": {
+          "provenance": {
+            "referenced_claims": [
+              "tpp1_is_novel_pd_dmt"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::limitation_in_vitro_only",
+      "label": "limitation_in_vitro_only",
+      "title": "Limitation: in vitro validation only",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "The experimental validation of TPP1's role in alpha-synuclein aggregation was performed exclusively in an in vitro PFF seeding model using SH-SY5Y neuroblastoma cells. In vivo validation in animal models and clinical relevance in human PD patients remain to be demonstrated.",
+      "prior": 0.95,
+      "belief": 0.95,
+      "exported": false,
+      "metadata": {
+        "prior": 0.95,
+        "prior_justification": "Factual statement about validation scope."
+      }
+    },
+    {
+      "id": "github:pd_dmt_discovery::limitation_single_cell_line",
+      "label": "limitation_single_cell_line",
+      "title": "Limitation: single cell line with A53T mutation",
+      "type": "claim",
+      "module": "s4_discussion",
+      "content": "Validation was performed in a single cell line (A53T alpha-synuclein-EGFP SH-SY5Y), which carries a familial PD mutation (A53T). Results may not generalize to wild-type alpha-synuclein or primary neuronal cultures.",
+      "prior": 0.95,
+      "belief": 0.95,
+      "exported": false,
+      "metadata": {
+        "prior": 0.95,
+        "prior_justification": "Factual statement about experimental model."
+      }
+    },
+    {
+      "id": "strat_0",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s2_methods",
+      "reason": ""
+    },
+    {
+      "id": "strat_1",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s2_methods",
+      "reason": ""
+    },
+    {
+      "id": "strat_2",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s2_methods",
+      "reason": ""
+    },
+    {
+      "id": "strat_3",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s3_results",
+      "reason": ""
+    },
+    {
+      "id": "strat_4",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s3_results",
+      "reason": ""
+    },
+    {
+      "id": "strat_5",
+      "type": "strategy",
+      "strategy_type": "induction",
+      "module": "s3_results",
+      "reason": ""
+    },
+    {
+      "id": "strat_6",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s3_results",
+      "reason": ""
+    },
+    {
+      "id": "strat_7",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s3_results",
+      "reason": ""
+    },
+    {
+      "id": "strat_8",
+      "type": "strategy",
+      "strategy_type": "induction",
+      "module": "s3_results",
+      "reason": ""
+    },
+    {
+      "id": "strat_9",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s3_results",
+      "reason": ""
+    },
+    {
+      "id": "strat_10",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s4_discussion",
+      "reason": ""
+    },
+    {
+      "id": "strat_11",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s4_discussion",
+      "reason": ""
+    },
+    {
+      "id": "strat_12",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s4_discussion",
+      "reason": ""
+    },
+    {
+      "id": "strat_13",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s4_discussion",
+      "reason": ""
+    },
+    {
+      "id": "strat_14",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s4_discussion",
+      "reason": ""
+    },
+    {
+      "id": "strat_15",
+      "type": "strategy",
+      "strategy_type": "compare",
+      "module": "s4_discussion",
+      "reason": ""
+    },
+    {
+      "id": "strat_16",
+      "type": "strategy",
+      "strategy_type": "abduction",
+      "module": "s4_discussion",
+      "reason": ""
+    },
+    {
+      "id": "strat_17",
+      "type": "strategy",
+      "strategy_type": "support",
+      "module": "s4_discussion",
+      "reason": ""
+    }
+  ],
+  "edges": [
+    {
+      "source": "github:pd_dmt_discovery::kg_prediction_2527_targets",
+      "target": "strat_0",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::ora_definition",
+      "target": "strat_0",
+      "role": "background"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pd_association_genes",
+      "target": "strat_0",
+      "role": "background"
+    },
+    {
+      "source": "strat_0",
+      "target": "github:pd_dmt_discovery::ora_74_enriched",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::ora_74_enriched",
+      "target": "strat_1",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pd_association_genes",
+      "target": "strat_1",
+      "role": "background"
+    },
+    {
+      "source": "strat_1",
+      "target": "github:pd_dmt_discovery::novel_targets_filtered",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::novel_targets_filtered",
+      "target": "strat_2",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_eprs1_connected_to_snca",
+      "target": "strat_2",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::kg_ai_approach",
+      "target": "strat_2",
+      "role": "background"
+    },
+    {
+      "source": "strat_2",
+      "target": "github:pd_dmt_discovery::tpp1_top_candidate",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_upregulation_supports_dmt",
+      "target": "strat_3",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::deseq2_setup",
+      "target": "strat_3",
+      "role": "background"
+    },
+    {
+      "source": "strat_3",
+      "target": "github:pd_dmt_discovery::tpp1_upregulated_late_pd",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_upregulation_supports_dmt",
+      "target": "strat_4",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::snrna_expression_setup",
+      "target": "strat_4",
+      "role": "background"
+    },
+    {
+      "source": "strat_4",
+      "target": "github:pd_dmt_discovery::tpp1_expression_elevated_all_pd_cells",
+      "role": "conclusion"
+    },
+    {
+      "source": "strat_5",
+      "target": "github:pd_dmt_discovery::tpp1_upregulation_supports_dmt",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_modulates_aggregation",
+      "target": "strat_6",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pff_model_definition",
+      "target": "strat_6",
+      "role": "background"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_knockdown_50pct",
+      "target": "strat_6",
+      "role": "background"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pff_no_cytotoxicity",
+      "target": "strat_6",
+      "role": "background"
+    },
+    {
+      "source": "strat_6",
+      "target": "github:pd_dmt_discovery::tpp1_kd_increases_aggregation",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_modulates_aggregation",
+      "target": "strat_7",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pff_model_definition",
+      "target": "strat_7",
+      "role": "background"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_knockdown_50pct",
+      "target": "strat_7",
+      "role": "background"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pff_no_cytotoxicity",
+      "target": "strat_7",
+      "role": "background"
+    },
+    {
+      "source": "strat_7",
+      "target": "github:pd_dmt_discovery::tpp1_kd_increases_insoluble_fraction",
+      "role": "conclusion"
+    },
+    {
+      "source": "strat_8",
+      "target": "github:pd_dmt_discovery::tpp1_modulates_aggregation",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::alphafold_predicts_interaction",
+      "target": "strat_9",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::interface_at_catalytic_triad",
+      "target": "strat_9",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::substrate_like_binding",
+      "target": "strat_9",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::alphafold_multimer_method",
+      "target": "strat_9",
+      "role": "background"
+    },
+    {
+      "source": "strat_9",
+      "target": "github:pd_dmt_discovery::structural_supports_proteolytic_mechanism",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_top_candidate",
+      "target": "strat_10",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_upregulation_supports_dmt",
+      "target": "strat_10",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_modulates_aggregation",
+      "target": "strat_10",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::alpha_syn_pathology",
+      "target": "strat_10",
+      "role": "background"
+    },
+    {
+      "source": "strat_10",
+      "target": "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt",
+      "target": "strat_11",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::structural_supports_proteolytic_mechanism",
+      "target": "strat_11",
+      "role": "premise"
+    },
+    {
+      "source": "strat_11",
+      "target": "github:pd_dmt_discovery::tpp1_has_proteolytic_mechanism",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_upregulated_late_pd",
+      "target": "strat_12",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_modulates_aggregation",
+      "target": "strat_12",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::alpha_syn_pathology",
+      "target": "strat_12",
+      "role": "background"
+    },
+    {
+      "source": "strat_12",
+      "target": "github:pd_dmt_discovery::tpp1_protective_role",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_protective_role",
+      "target": "strat_13",
+      "role": "premise"
+    },
+    {
+      "source": "strat_13",
+      "target": "github:pd_dmt_discovery::obs_tpp1_selective_pattern",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::alt_nonspecific_stress",
+      "target": "strat_14",
+      "role": "premise"
+    },
+    {
+      "source": "strat_14",
+      "target": "github:pd_dmt_discovery::obs_tpp1_selective_pattern",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pred_protective_selectivity",
+      "target": "strat_15",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pred_stress_broad_effects",
+      "target": "strat_15",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::obs_tpp1_selective_pattern",
+      "target": "strat_15",
+      "role": "premise"
+    },
+    {
+      "source": "strat_15",
+      "target": "github:pd_dmt_discovery::_anon_002",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_protective_role",
+      "target": "strat_16",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::alt_nonspecific_stress",
+      "target": "strat_16",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pred_protective_selectivity",
+      "target": "strat_16",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::pred_stress_broad_effects",
+      "target": "strat_16",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::obs_tpp1_selective_pattern",
+      "target": "strat_16",
+      "role": "premise"
+    },
+    {
+      "source": "strat_16",
+      "target": "github:pd_dmt_discovery::_anon_002",
+      "role": "conclusion"
+    },
+    {
+      "source": "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt",
+      "target": "strat_17",
+      "role": "premise"
+    },
+    {
+      "source": "github:pd_dmt_discovery::kg_ai_approach",
+      "target": "strat_17",
+      "role": "background"
+    },
+    {
+      "source": "strat_17",
+      "target": "github:pd_dmt_discovery::framework_is_generalizable",
+      "role": "conclusion"
+    }
+  ]
+}

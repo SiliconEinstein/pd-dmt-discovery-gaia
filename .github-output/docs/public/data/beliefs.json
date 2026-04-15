@@ -1,0 +1,350 @@
+{
+  "beliefs": [
+    {
+      "belief": 0.5,
+      "knowledge_id": "github:pd_dmt_discovery::_anon_000",
+      "label": null
+    },
+    {
+      "belief": 0.5,
+      "knowledge_id": "github:pd_dmt_discovery::_anon_001",
+      "label": null
+    },
+    {
+      "belief": 0.9999988825916077,
+      "knowledge_id": "github:pd_dmt_discovery::_anon_002",
+      "label": null
+    },
+    {
+      "belief": 0.5,
+      "knowledge_id": "github:pd_dmt_discovery::_anon_003",
+      "label": null
+    },
+    {
+      "belief": 0.65,
+      "knowledge_id": "github:pd_dmt_discovery::alphafold_predicts_interaction",
+      "label": "alphafold_predicts_interaction"
+    },
+    {
+      "belief": 0.42075195387484426,
+      "knowledge_id": "github:pd_dmt_discovery::alt_nonspecific_stress",
+      "label": "alt_nonspecific_stress"
+    },
+    {
+      "belief": 0.7237669725479661,
+      "knowledge_id": "github:pd_dmt_discovery::framework_is_generalizable",
+      "label": "framework_is_generalizable"
+    },
+    {
+      "belief": 0.6,
+      "knowledge_id": "github:pd_dmt_discovery::interface_at_catalytic_triad",
+      "label": "interface_at_catalytic_triad"
+    },
+    {
+      "belief": 0.75,
+      "knowledge_id": "github:pd_dmt_discovery::kg_advantages",
+      "label": "kg_advantages"
+    },
+    {
+      "belief": 0.8,
+      "knowledge_id": "github:pd_dmt_discovery::kg_prediction_2527_targets",
+      "label": "kg_prediction_2527_targets"
+    },
+    {
+      "belief": 0.95,
+      "knowledge_id": "github:pd_dmt_discovery::limitation_in_vitro_only",
+      "label": "limitation_in_vitro_only"
+    },
+    {
+      "belief": 0.95,
+      "knowledge_id": "github:pd_dmt_discovery::limitation_single_cell_line",
+      "label": "limitation_single_cell_line"
+    },
+    {
+      "belief": 0.95,
+      "knowledge_id": "github:pd_dmt_discovery::no_approved_dmt",
+      "label": "no_approved_dmt"
+    },
+    {
+      "belief": 0.8769386119999999,
+      "knowledge_id": "github:pd_dmt_discovery::novel_targets_filtered",
+      "label": "novel_targets_filtered"
+    },
+    {
+      "belief": 0.9996464531726263,
+      "knowledge_id": "github:pd_dmt_discovery::obs_tpp1_selective_pattern",
+      "label": "obs_tpp1_selective_pattern"
+    },
+    {
+      "belief": 0.8393200000000001,
+      "knowledge_id": "github:pd_dmt_discovery::ora_74_enriched",
+      "label": "ora_74_enriched"
+    },
+    {
+      "belief": 0.9,
+      "knowledge_id": "github:pd_dmt_discovery::pff_no_cytotoxicity",
+      "label": "pff_no_cytotoxicity"
+    },
+    {
+      "belief": 0.9995382207312852,
+      "knowledge_id": "github:pd_dmt_discovery::pred_protective_selectivity",
+      "label": "pred_protective_selectivity"
+    },
+    {
+      "belief": 0.9992973722802444,
+      "knowledge_id": "github:pd_dmt_discovery::pred_stress_broad_effects",
+      "label": "pred_stress_broad_effects"
+    },
+    {
+      "belief": 0.5804903217499999,
+      "knowledge_id": "github:pd_dmt_discovery::structural_supports_proteolytic_mechanism",
+      "label": "structural_supports_proteolytic_mechanism"
+    },
+    {
+      "belief": 0.55,
+      "knowledge_id": "github:pd_dmt_discovery::substrate_like_binding",
+      "label": "substrate_like_binding"
+    },
+    {
+      "belief": 0.9,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_eprs1_connected_to_snca",
+      "label": "tpp1_eprs1_connected_to_snca"
+    },
+    {
+      "belief": 0.9236160814865749,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_expression_elevated_all_pd_cells",
+      "label": "tpp1_expression_elevated_all_pd_cells"
+    },
+    {
+      "belief": 0.6599496895601347,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_has_proteolytic_mechanism",
+      "label": "tpp1_has_proteolytic_mechanism"
+    },
+    {
+      "belief": 0.6898935487836168,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt",
+      "label": "tpp1_is_novel_pd_dmt"
+    },
+    {
+      "belief": 0.9697415329334769,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_kd_increases_aggregation",
+      "label": "tpp1_kd_increases_aggregation"
+    },
+    {
+      "belief": 0.9540591285629342,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_kd_increases_insoluble_fraction",
+      "label": "tpp1_kd_increases_insoluble_fraction"
+    },
+    {
+      "belief": 0.9,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_knockdown_50pct",
+      "label": "tpp1_knockdown_50pct"
+    },
+    {
+      "belief": 0.7667028622175837,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_modulates_aggregation",
+      "label": "tpp1_modulates_aggregation"
+    },
+    {
+      "belief": 0.85,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_not_significant_early_pd",
+      "label": "tpp1_not_significant_early_pd"
+    },
+    {
+      "belief": 0.8675607901748417,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_protective_role",
+      "label": "tpp1_protective_role"
+    },
+    {
+      "belief": 0.8148355715103213,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_top_candidate",
+      "label": "tpp1_top_candidate"
+    },
+    {
+      "belief": 0.969855696702101,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_upregulated_late_pd",
+      "label": "tpp1_upregulated_late_pd"
+    },
+    {
+      "belief": 0.715623157102892,
+      "knowledge_id": "github:pd_dmt_discovery::tpp1_upregulation_supports_dmt",
+      "label": "tpp1_upregulation_supports_dmt"
+    }
+  ],
+  "diagnostics": {
+    "belief_history": {
+      "github:pd_dmt_discovery::__conjunction_result_3a5f4336": [
+        0.40067557505043766
+      ],
+      "github:pd_dmt_discovery::__conjunction_result_5549fc98": [
+        0.215071
+      ],
+      "github:pd_dmt_discovery::__conjunction_result_7ff4c1cd": [
+        0.7444737473850536
+      ],
+      "github:pd_dmt_discovery::__conjunction_result_8f8274a0": [
+        0.4477037575942869
+      ],
+      "github:pd_dmt_discovery::__conjunction_result_ee46ba35": [
+        0.7886662612984001
+      ],
+      "github:pd_dmt_discovery::__equivalence_result_b6ac6954": [
+        0.999999731557799
+      ],
+      "github:pd_dmt_discovery::__equivalence_result_e6b75961": [
+        0.9998204557239225
+      ],
+      "github:pd_dmt_discovery::__implication_result_0b8c490c": [
+        0.909614334894566
+      ],
+      "github:pd_dmt_discovery::__implication_result_151de08e": [
+        0.42075195387484426
+      ],
+      "github:pd_dmt_discovery::__implication_result_1a00001e": [
+        0.8964943552889846
+      ],
+      "github:pd_dmt_discovery::__implication_result_1ff92c6f": [
+        0.8463560305574657
+      ],
+      "github:pd_dmt_discovery::__implication_result_26fd7fb4": [
+        0.85
+      ],
+      "github:pd_dmt_discovery::__implication_result_55c88384": [
+        0.85
+      ],
+      "github:pd_dmt_discovery::__implication_result_6f4da7ef": [
+        0.8942527647076529
+      ],
+      "github:pd_dmt_discovery::__implication_result_87c4b38d": [
+        0.8928478764670905
+      ],
+      "github:pd_dmt_discovery::__implication_result_88d6cf25": [
+        0.8
+      ],
+      "github:pd_dmt_discovery::__implication_result_9a70270e": [
+        0.9000000000000001
+      ],
+      "github:pd_dmt_discovery::__implication_result_b1e94a8e": [
+        0.75
+      ],
+      "github:pd_dmt_discovery::__implication_result_d34bede6": [
+        0.8
+      ],
+      "github:pd_dmt_discovery::__implication_result_dbd0a66b": [
+        0.65
+      ],
+      "github:pd_dmt_discovery::__implication_result_e216e665": [
+        0.8285470594817226
+      ],
+      "github:pd_dmt_discovery::_anon_000": [
+        0.5
+      ],
+      "github:pd_dmt_discovery::_anon_001": [
+        0.5
+      ],
+      "github:pd_dmt_discovery::_anon_002": [
+        0.9999988825916077
+      ],
+      "github:pd_dmt_discovery::_anon_003": [
+        0.5
+      ],
+      "github:pd_dmt_discovery::alphafold_predicts_interaction": [
+        0.65
+      ],
+      "github:pd_dmt_discovery::alt_nonspecific_stress": [
+        0.42075195387484426
+      ],
+      "github:pd_dmt_discovery::framework_is_generalizable": [
+        0.7237669725479661
+      ],
+      "github:pd_dmt_discovery::interface_at_catalytic_triad": [
+        0.6
+      ],
+      "github:pd_dmt_discovery::kg_advantages": [
+        0.75
+      ],
+      "github:pd_dmt_discovery::kg_prediction_2527_targets": [
+        0.8
+      ],
+      "github:pd_dmt_discovery::limitation_in_vitro_only": [
+        0.95
+      ],
+      "github:pd_dmt_discovery::limitation_single_cell_line": [
+        0.95
+      ],
+      "github:pd_dmt_discovery::no_approved_dmt": [
+        0.95
+      ],
+      "github:pd_dmt_discovery::novel_targets_filtered": [
+        0.8769386119999999
+      ],
+      "github:pd_dmt_discovery::obs_tpp1_selective_pattern": [
+        0.9996464531726263
+      ],
+      "github:pd_dmt_discovery::ora_74_enriched": [
+        0.8393200000000001
+      ],
+      "github:pd_dmt_discovery::pff_no_cytotoxicity": [
+        0.9
+      ],
+      "github:pd_dmt_discovery::pred_protective_selectivity": [
+        0.9995382207312852
+      ],
+      "github:pd_dmt_discovery::pred_stress_broad_effects": [
+        0.9992973722802444
+      ],
+      "github:pd_dmt_discovery::structural_supports_proteolytic_mechanism": [
+        0.5804903217499999
+      ],
+      "github:pd_dmt_discovery::substrate_like_binding": [
+        0.55
+      ],
+      "github:pd_dmt_discovery::tpp1_eprs1_connected_to_snca": [
+        0.9
+      ],
+      "github:pd_dmt_discovery::tpp1_expression_elevated_all_pd_cells": [
+        0.9236160814865749
+      ],
+      "github:pd_dmt_discovery::tpp1_has_proteolytic_mechanism": [
+        0.6599496895601347
+      ],
+      "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt": [
+        0.6898935487836168
+      ],
+      "github:pd_dmt_discovery::tpp1_kd_increases_aggregation": [
+        0.9697415329334769
+      ],
+      "github:pd_dmt_discovery::tpp1_kd_increases_insoluble_fraction": [
+        0.9540591285629342
+      ],
+      "github:pd_dmt_discovery::tpp1_knockdown_50pct": [
+        0.9
+      ],
+      "github:pd_dmt_discovery::tpp1_modulates_aggregation": [
+        0.7667028622175837
+      ],
+      "github:pd_dmt_discovery::tpp1_not_significant_early_pd": [
+        0.85
+      ],
+      "github:pd_dmt_discovery::tpp1_protective_role": [
+        0.8675607901748417
+      ],
+      "github:pd_dmt_discovery::tpp1_top_candidate": [
+        0.8148355715103213
+      ],
+      "github:pd_dmt_discovery::tpp1_upregulated_late_pd": [
+        0.969855696702101
+      ],
+      "github:pd_dmt_discovery::tpp1_upregulation_supports_dmt": [
+        0.715623157102892
+      ]
+    },
+    "converged": true,
+    "direction_changes": {},
+    "iterations_run": 2,
+    "max_change_at_stop": 0.0,
+    "treewidth": 3
+  },
+  "gaia_lang_version": "0.4.1",
+  "ir_hash": "sha256:99e65709a630e3697bf82c83fdbe51c12c0cef39b4441e7a28788f194447aab8"
+}
