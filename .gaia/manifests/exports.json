@@ -1,0 +1,36 @@
+{
+  "exports": [
+    {
+      "content": "The integrative framework combining knowledge graph-based AI prediction with subgraph-level enrichment analysis, followed by multi-modal experimental validation (transcriptomic, cellular, biochemical, structural), provides a generalizable strategy for therapeutic target identification applicable to diverse disease contexts beyond PD. The framework does not require disease-specific training or additional experimental datasets.",
+      "content_hash": "882ba61822a0f26239b87a713d731e7880e0523cddff5644db6d28e17d0a5c24",
+      "label": "framework_is_generalizable",
+      "qid": "github:pd_dmt_discovery::framework_is_generalizable",
+      "type": "claim"
+    },
+    {
+      "content": "AlphaFold-Multimer structural modeling provides a mechanistic explanation for TPP1's role: it predicts a direct TPP1-alpha-synuclein interaction at the catalytic triad (Ser475-Glu272-Asp360) with substrate-like binding geometry, consistent with proteolytic clearance of alpha-synuclein by TPP1's serine protease activity.",
+      "content_hash": "ed2a2e67fe9af76ca4cff81fa66bf5f5bac263adebcc2b5774d6a6d200c55c5a",
+      "label": "tpp1_has_proteolytic_mechanism",
+      "qid": "github:pd_dmt_discovery::tpp1_has_proteolytic_mechanism",
+      "type": "claim"
+    },
+    {
+      "content": "TPP1 (tripeptidyl peptidase 1) is a previously underappreciated and mechanistically plausible disease-modifying therapeutic (DMT) target for Parkinson's disease. This conclusion is supported by convergent evidence from: (1) AI-based knowledge graph prediction and subgraph enrichment analysis identifying TPP1 as a top novel candidate, (2) transcriptomic upregulation selectively in late-stage PD dopaminergic neurons, and (3) functional validation showing TPP1 knockdown increases alpha-synuclein aggregation in vitro.",
+      "content_hash": "560afbf6f9b1a8ba6fd251f302a981cf02af5e9cd8581574d7f430937eb585d5",
+      "label": "tpp1_is_novel_pd_dmt",
+      "qid": "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt",
+      "type": "claim"
+    },
+    {
+      "content": "TPP1 plays a protective role in alpha-synuclein homeostasis: its expression is upregulated in PD (possibly as a compensatory response to increasing alpha-synuclein pathology), and its loss-of-function (knockdown) leads to increased alpha-synuclein aggregation. This is consistent with TPP1's known function as a lysosomal serine protease involved in protein clearance, specifically neuronal ceroid lipofuscinosis (CLN2 disease) when mutated.",
+      "content_hash": "da146c1ef1eae26e96f2427fecdd2bebdff2d71b8619de73833623209dabff04",
+      "label": "tpp1_protective_role",
+      "qid": "github:pd_dmt_discovery::tpp1_protective_role",
+      "type": "claim"
+    }
+  ],
+  "ir_hash": "sha256:99e65709a630e3697bf82c83fdbe51c12c0cef39b4441e7a28788f194447aab8",
+  "manifest_schema_version": 1,
+  "package": "pd-dmt-discovery",
+  "version": "0.1.0"
+}

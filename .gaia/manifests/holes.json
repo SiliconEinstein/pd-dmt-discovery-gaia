@@ -1,0 +1,58 @@
+{
+  "holes": [
+    {
+      "content": "AlphaFold-Multimer v3 predicted a 1:1 complex between alpha-synuclein (Chain A) and TPP1 (Chain B) with high confidence in the folded TPP1 region and lower confidence across the disordered alpha-synuclein chain, consistent with the predicted alignment error (PAE) matrix.",
+      "content_hash": "94de9c1363deb86af4f34dfe7725e8cafab918853d36a2673eb0dbfc7b72fefe",
+      "interface_hash": "sha256:9c9376d8050d3f06f8d9e0f6f38fcc4aff307a64b35c16a346b62ac3bf865a70",
+      "label": "alphafold_predicts_interaction",
+      "qid": "github:pd_dmt_discovery::alphafold_predicts_interaction",
+      "required_by": [
+        "github:pd_dmt_discovery::tpp1_has_proteolytic_mechanism"
+      ]
+    },
+    {
+      "content": "Contact-density profiling of the AlphaFold-Multimer model identified two dominant alpha-synuclein regions -- A20-23 (E-K-T-K) and A86-95 (L-Y-V-S-K-T) -- interacting with TPP1, with additional weaker contacts near A74-77. On TPP1, the interface spans a broad interaction patch (B179-192 and extending toward residues flanking the catalytic domain, B360-361, B472-476).",
+      "content_hash": "b533dd0c54fc0700b3020a85cfc4ce6483356d45696bd7fe3cc6e03a9a2a9df5",
+      "interface_hash": "sha256:c3876763f975cda3ef1cc5ca6868eabe2a01d36dccba5986c3ec0f821722aba6",
+      "label": "interface_at_catalytic_triad",
+      "qid": "github:pd_dmt_discovery::interface_at_catalytic_triad",
+      "required_by": [
+        "github:pd_dmt_discovery::tpp1_has_proteolytic_mechanism"
+      ]
+    },
+    {
+      "content": "The Standigm ASK knowledge graph AI platform, queried with Parkinson's disease as the target disease, predicted 2,527 potential therapeutic target genes from a knowledge graph containing 30,888 biomedical entities. These predictions are based on graph neural network link prediction scores between gene nodes and the PD disease node.",
+      "content_hash": "9ba54d8d1698065e295093b2df31c02d316f4b509c2fc209b4ea1eef8b3ffa82",
+      "interface_hash": "sha256:1a0b15c27b424145e150be28a54f3d40f885e17a63633f8596cad55dcf86f2bb",
+      "label": "kg_prediction_2527_targets",
+      "qid": "github:pd_dmt_discovery::kg_prediction_2527_targets",
+      "required_by": [
+        "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt"
+      ]
+    },
+    {
+      "content": "Alpha-synuclein residues A21 (K) and A22 (T) are positioned in close proximity to TPP1's catalytic triad (Ser475, Glu272, Asp360) with relaxed heavy-atom distances of A21-Ser475 = 2.95 angstrom and A22-Asp360 = 3.01 angstrom. This configuration is consistent with a substrate-like binding mode that positions the alpha-synuclein N-terminus near the catalytic pocket, facilitating proteolytic processing.",
+      "content_hash": "f8046bb5ce204a1e490e39fa7a03926ba9b752987016a560f79901467729ec39",
+      "interface_hash": "sha256:1a5de57d6d2b99bc6ed4b97729269c78f8b27ef7c58c751abd0a67eb6e8461d2",
+      "label": "substrate_like_binding",
+      "qid": "github:pd_dmt_discovery::substrate_like_binding",
+      "required_by": [
+        "github:pd_dmt_discovery::tpp1_has_proteolytic_mechanism"
+      ]
+    },
+    {
+      "content": "In the knowledge graph subgraph for the 5 novel candidates, TPP1 and EPRS1 are connected to SNCA (alpha-synuclein gene) through intermediate nodes, while PTRH2, MYH9, and LARP7 lack direct or short-path connections to SNCA. This topological feature distinguishes TPP1 and EPRS1 as candidates with closer network proximity to the central PD pathology gene.",
+      "content_hash": "71c1a953bdc8c032e3013ce7aace29d56cfcdcd7d9ca89c2ad3c5267f1bf6521",
+      "interface_hash": "sha256:347a18fa54a8869c6556171ed35d4cd0533c6e044ef246de019740b62e0b908b",
+      "label": "tpp1_eprs1_connected_to_snca",
+      "qid": "github:pd_dmt_discovery::tpp1_eprs1_connected_to_snca",
+      "required_by": [
+        "github:pd_dmt_discovery::tpp1_is_novel_pd_dmt"
+      ]
+    }
+  ],
+  "ir_hash": "sha256:99e65709a630e3697bf82c83fdbe51c12c0cef39b4441e7a28788f194447aab8",
+  "manifest_schema_version": 1,
+  "package": "pd-dmt-discovery",
+  "version": "0.1.0"
+}

@@ -1,0 +1,7 @@
+{
+  "bridges": [],
+  "ir_hash": "sha256:99e65709a630e3697bf82c83fdbe51c12c0cef39b4441e7a28788f194447aab8",
+  "manifest_schema_version": 1,
+  "package": "pd-dmt-discovery",
+  "version": "0.1.0"
+}
